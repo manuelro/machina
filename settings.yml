@@ -1,0 +1,10 @@
+runtime: claude
+limits:
+  cycles: 3
+  questions: 2
+  agent_seconds: 600
+  run_seconds: 2700
+  check_seconds: 300
+  allowance_usd: 5
+  minimum_call_usd: 0.25
+  chat_messages: 10

@@ -1,0 +1,799 @@
+
+> machina@0.0.1 start
+> tsx src/cli/index.ts
+
+ Software Factory · Machina
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: checking
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: checking
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: checking
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: ready · 2.1.197 (Claude Code) · existing login ready
+ Runs location: checking
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: ready · 2.1.197 (Claude Code) · existing login ready
+ Runs location: ready · ~/machina/runs/a2-claude
+ Ready
+
+ ❯ New app
+   Recheck readiness
+   Exit
+
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: ready · 2.1.197 (Claude Code) · existing login ready
+ Runs location: ready · ~/machina/runs/a2-claude
+
+ Describe the app you want to build:
+ ╭────────────────────────────────────────────────────────────────────────────────────────────────╮
+ │ A habit tracker with daily completion, streaks, and persistence                                │
+ ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+ Enter build · Esc back · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: ready · 2.1.197 (Claude Code) · existing login ready
+ Runs location: ready · ~/machina/runs/a2-claude
+
+ Describe the app you want to build:
+ ╭────────────────────────────────────────────────────────────────────────────────────────────────╮
+ │ Build a habit tracker: add habits, mark completion today, show streaks, persist across         │
+ │ reloads, and visibly reject empty names.                                                       │
+ ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+ Enter build · Esc back · Ctrl+C exit
+ Software Factory · Machina
+
+ Rechecking readiness · 0s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+Specifier: defining the contract
+ Software Factory · Machina
+
+ Specifier: defining the contract · 0s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 1s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 2s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 3s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 4s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 5s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 6s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 7s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 8s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 9s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 10s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 11s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 12s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 13s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 14s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 15s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 16s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+Builder: implementing — cycle 1/3
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 16s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 17s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 18s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 19s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 20s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 21s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 22s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 23s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 24s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 25s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 26s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 27s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 28s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 29s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 30s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 31s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 32s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 33s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 34s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 35s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 36s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 37s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 38s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 39s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 40s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 41s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 42s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 43s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 44s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 45s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 46s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 47s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 48s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 49s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 50s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 51s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 52s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 53s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 54s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 55s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 56s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 57s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 58s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 59s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 60s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 61s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 62s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 63s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 64s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 65s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 66s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 67s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 68s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 69s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 70s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 71s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 72s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 73s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 74s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 75s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 76s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 77s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 78s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 79s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 80s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 81s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 82s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 83s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 84s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 85s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 86s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 87s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 88s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 89s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 90s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 91s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 92s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 93s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 94s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 95s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 96s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 97s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 98s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 99s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 100s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 101s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 102s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Builder: implementing — cycle 1/3 · 103s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+Checking: source snapshot and install/build
+ Software Factory · Machina
+
+ Checking: source snapshot and install/build · 103s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Checking: source snapshot and install/build · 104s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Checking: source snapshot and install/build · 105s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Result: blocked
+ A2 outcome: handoff_recorded
+ Factory-observed install and build passed. Milestone A stops here; agent review is pending.
+ Run directory: ~/machina/runs/a2-claude/build-a-habit-tracker-add-habit
+ s-mark-co-tSJIYg
+ Transcript: ~/machina/runs/a2-claude/build-a-habit-tracker-add-habits-m
+ ark-co-tSJIYg/transcript.md
+ Report: ~/machina/runs/a2-claude/build-a-habit-tracker-add-habits-mark-
+ co-tSJIYg/report.yml
+ Build: ~/machina/runs/a2-claude/build-a-habit-tracker-add-habits-mark-c
+ o-tSJIYg/check-1/dist
+ Cost: $0.4406 · 105s
+ Agent calls: 2/2
+ Specifier review and revision cycles belong to milestone B.
+ Functional/browser behavior has not been independently verified.
+ Generated commands run with local user privileges; Docker, credential isolation and hard resource
+ caps are deferred.
+
+ ❯ New app
+   Back to menu
+   Exit
+
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+
+ Result: blocked
+ A2 outcome: handoff_recorded
+ Factory-observed install and build passed. Milestone A stops here; agent review is pending.
+ Run directory: ~/machina/runs/a2-claude/build-a-habit-tracker-add-habit
+ s-mark-co-tSJIYg
+ Transcript: ~/machina/runs/a2-claude/build-a-habit-tracker-add-habits-m
+ ark-co-tSJIYg/transcript.md
+ Report: ~/machina/runs/a2-claude/build-a-habit-tracker-add-habits-mark-
+ co-tSJIYg/report.yml
+ Build: ~/machina/runs/a2-claude/build-a-habit-tracker-add-habits-mark-c
+ o-tSJIYg/check-1/dist
+ Cost: $0.4406 · 105s
+ Agent calls: 2/2
+ Specifier review and revision cycles belong to milestone B.
+ Functional/browser behavior has not been independently verified.
+ Generated commands run with local user privileges; Docker, credential isolation and hard resource
+ caps are deferred.
+
+   New app
+ ❯ Back to menu
+   Exit
+
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+
+ Result: blocked
+ A2 outcome: handoff_recorded
+ Factory-observed install and build passed. Milestone A stops here; agent review is pending.
+ Run directory: ~/machina/runs/a2-claude/build-a-habit-tracker-add-habit
+ s-mark-co-tSJIYg
+ Transcript: ~/machina/runs/a2-claude/build-a-habit-tracker-add-habits-m
+ ark-co-tSJIYg/transcript.md
+ Report: ~/machina/runs/a2-claude/build-a-habit-tracker-add-habits-mark-
+ co-tSJIYg/report.yml
+ Build: ~/machina/runs/a2-claude/build-a-habit-tracker-add-habits-mark-c
+ o-tSJIYg/check-1/dist
+ Cost: $0.4406 · 105s
+ Agent calls: 2/2
+ Specifier review and revision cycles belong to milestone B.
+ Functional/browser behavior has not been independently verified.
+ Generated commands run with local user privileges; Docker, credential isolation and hard resource
+ caps are deferred.
+
+   New app
+   Back to menu
+ ❯ Exit
+
+ Stopping processes and saving available artifacts…
+⠙

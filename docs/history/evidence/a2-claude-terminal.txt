@@ -1,0 +1,146 @@
+
+> machina@0.0.1 start
+> tsx src/cli/index.ts
+
+ Software Factory · Machina
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: checking
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: checking
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: checking
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: ready · 2.1.197 (Claude Code) · existing login ready
+ Runs location: checking
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: ready · 2.1.197 (Claude Code) · existing login ready
+ Runs location: ready · ~/machina/runs/a2-claude
+ Ready
+
+ ❯ New app
+   Recheck readiness
+   Exit
+
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: ready · 2.1.197 (Claude Code) · existing login ready
+ Runs location: ready · ~/machina/runs/a2-claude
+
+ Describe the app you want to build:
+ ╭────────────────────────────────────────────────────────────────────────────────────────────────╮
+ │ A habit tracker with daily completion, streaks, and persistence                                │
+ ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+ Enter build · Esc back · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: ready · 2.1.197 (Claude Code) · existing login ready
+ Runs location: ready · ~/machina/runs/a2-claude
+
+ Describe the app you want to build:
+ ╭────────────────────────────────────────────────────────────────────────────────────────────────╮
+ │ Build a habit tracker: add habits, mark completion today, show streaks, persist across         │
+ │ reloads, and visibly reject empty names.                                                       │
+ ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+ Enter build · Esc back · Ctrl+C exit
+ Software Factory · Machina
+
+ Rechecking readiness · 0s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+Specifier: defining the contract
+ Software Factory · Machina
+
+ Specifier: defining the contract · 0s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 1s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 2s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Specifier: defining the contract · 3s
+ Working… Ctrl+C cancels and exits
+
+ Input is disabled while working.
+ Software Factory · Machina
+
+ Result: error
+ A2 outcome: not_reached
+ ValueError: runtime call failed; see local artifacts
+ Run directory: ~/machina/runs/a2-claude/build-a-habit-tracker-add-habit
+ s-mark-co-hHVMQQ
+ Transcript: ~/machina/runs/a2-claude/build-a-habit-tracker-add-habits-m
+ ark-co-hHVMQQ/transcript.md
+ Report: ~/machina/runs/a2-claude/build-a-habit-tracker-add-habits-mark-
+ co-hHVMQQ/report.yml
+ Build: unavailable
+ Cost: $0.0000 · 3s
+ Specifier review and revision cycles belong to milestone B.
+ Functional/browser behavior has not been independently verified.
+ Generated commands run with local user privileges; Docker, credential isolation and hard resource
+ caps are deferred.
+
+
+ ❯ New app
+   Back to menu
+   Exit
+
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+
+ Result: error
+ A2 outcome: not_reached
+ ValueError: runtime call failed; see local artifacts
+ Run directory: ~/machina/runs/a2-claude/build-a-habit-tracker-add-habit
+ s-mark-co-hHVMQQ
+ Transcript: ~/machina/runs/a2-claude/build-a-habit-tracker-add-habits-m
+ ark-co-hHVMQQ/transcript.md
+ Report: ~/machina/runs/a2-claude/build-a-habit-tracker-add-habits-mark-
+ co-hHVMQQ/report.yml
+ Build: unavailable
+ Cost: $0.0000 · 3s
+ Specifier review and revision cycles belong to milestone B.
+ Functional/browser behavior has not been independently verified.
+ Generated commands run with local user privileges; Docker, credential isolation and hard resource
+ caps are deferred.
+
+
+   New app
+   Back to menu
+ ❯ Exit
+
+ Stopping processes and saving available artifacts…
+⠙

@@ -1,0 +1,5 @@
+{"type":"thread.started","thread_id":"<sanitized>"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"<sanitized builder commentary>","phase":"commentary"}}
+{"type":"error","message":"You've hit your usage limit. Try again at Dec 16th, 2026 12:31 AM. <sanitized links>"}
+{"type":"turn.failed","error":{"message":"You've hit your usage limit. Try again at Dec 16th, 2026 12:31 AM. <sanitized links>"}}

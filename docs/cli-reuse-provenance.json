@@ -1,0 +1,33 @@
+{
+  "source": "thesis-cli",
+  "files": [
+    {
+      "path": "src/cli/ui/theme.ts",
+      "sha256": "b32eb16a5770f48be3089d9ba8de435415256146da1e5b9227e94f0b8a6b9208"
+    },
+    {
+      "path": "src/cli/interactive.ts",
+      "sha256": "841a10ba1b8d034656ade3454a1fc99744ecf7ebad7bd38c93487c5e07fa3510"
+    },
+    {
+      "path": "src/cli/ui/chat_text.ts",
+      "sha256": "0b5cd11e6d5ae38c150c1de0e8f1ab925087a51941d9c24506cd879520f9e2ca"
+    },
+    {
+      "path": "src/cli/ui/document_library.tsx",
+      "sha256": "8d4ca51e067ae8e21973a0a43fa0a3b2541eb21736637ebd5b0602d8372c900a"
+    },
+    {
+      "path": "src/cli/ui/chat.tsx",
+      "sha256": "9d48f8af291f24490fb1350af573b72e34cc168a7f38c5bcf7287d130e3687e0"
+    },
+    {
+      "path": "src/cli/ui/document_library.test.tsx",
+      "sha256": "11426d73a99e7481b24d768980e8b5ef9ec97d47a9341b27b60e4bb1d9737d8a"
+    },
+    {
+      "path": "src/core/preflight.ts",
+      "sha256": "8ea05eed5afe95864489dc6962a091a49525f9cda4ada3d253abbece9402f162"
+    }
+  ]
+}

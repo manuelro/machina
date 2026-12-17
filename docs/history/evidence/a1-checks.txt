@@ -1,0 +1,65 @@
+
+> machina@0.0.1 test
+> npm run test:python && npm run test:bridge
+
+
+> machina@0.0.1 test:python
+> .venv/bin/python -m unittest discover -s python/tests -v
+
+test_cancel_reaps_process_and_calls_coordinator_ownership_callbacks (test_process.OwnedProcesses.test_cancel_reaps_process_and_calls_coordinator_ownership_callbacks) ... ok
+test_descendant_holding_pipe_is_stopped_by_group_watchdog (test_process.OwnedProcesses.test_descendant_holding_pipe_is_stopped_by_group_watchdog) ... ok
+test_large_stdin_and_stream_capture_do_not_deadlock (test_process.OwnedProcesses.test_large_stdin_and_stream_capture_do_not_deadlock) ... ok
+test_spawn_callback_exception_still_reaps_owned_process (test_process.OwnedProcesses.test_spawn_callback_exception_still_reaps_owned_process) ... ok
+test_stop_before_spawn_creates_no_process (test_process.OwnedProcesses.test_stop_before_spawn_creates_no_process) ... ok
+test_timeout_and_idle_watchdog_capture_partial_bytes (test_process.OwnedProcesses.test_timeout_and_idle_watchdog_capture_partial_bytes) ... ok
+test_api_key_authentication_does_not_satisfy_account_readiness (test_runtime.RuntimeTests.test_api_key_authentication_does_not_satisfy_account_readiness) ... ok
+test_argv_default_model_and_role_permissions (test_runtime.RuntimeTests.test_argv_default_model_and_role_permissions) ... ok
+test_bad_limits_schema_and_nested_paths_fail_before_launch (test_runtime.RuntimeTests.test_bad_limits_schema_and_nested_paths_fail_before_launch) ... ok
+test_both_formats_retain_exact_prompt_and_unknown_codex_cost (test_runtime.RuntimeTests.test_both_formats_retain_exact_prompt_and_unknown_codex_cost) ... ok
+test_codex_capability_blocker_prevents_runtime_launch (test_runtime.RuntimeTests.test_codex_capability_blocker_prevents_runtime_launch) ... ok
+test_codex_file_and_stream_answer_must_match (test_runtime.RuntimeTests.test_codex_file_and_stream_answer_must_match) ... ok
+test_invalid_payload_and_nonzero_exit_never_succeed (test_runtime.RuntimeTests.test_invalid_payload_and_nonzero_exit_never_succeed) ... ok
+test_missing_final_error_events_and_extra_results_fail (test_runtime.RuntimeTests.test_missing_final_error_events_and_extra_results_fail) ... ok
+test_nested_provider_error (test_runtime.RuntimeTests.test_nested_provider_error) ... ok
+test_probe_does_not_return_account_details (test_runtime.RuntimeTests.test_probe_does_not_return_account_details) ... ok
+test_role_tool_rules_and_no_delegation (test_runtime.RuntimeTests.test_role_tool_rules_and_no_delegation) ... ok
+test_timeout_and_interruption_preserve_telemetry (test_runtime.RuntimeTests.test_timeout_and_interruption_preserve_telemetry) ... ok
+test_blocked_readiness_rechecks_without_relaunch (test_terminal.TerminalChecks.test_blocked_readiness_rechecks_without_relaunch) ... ok
+test_changed_prerequisite_preserves_draft (test_terminal.TerminalChecks.test_changed_prerequisite_preserves_draft) ... ok
+test_help_and_non_tty_do_not_check_auth (test_terminal.TerminalChecks.test_help_and_non_tty_do_not_check_auth) ... ok
+test_invalid_output_nonzero_exit_and_missing_terminator_remain_in_session (test_terminal.TerminalChecks.test_invalid_output_nonzero_exit_and_missing_terminator_remain_in_session) ... ok
+test_menu_empty_escape_recheck_and_exit_make_no_model_calls (test_terminal.TerminalChecks.test_menu_empty_escape_recheck_and_exit_make_no_model_calls) ... ok
+test_raw_ctrl_c_sigint_and_sigterm_cancel_active_groups_and_save_partials (test_terminal.TerminalChecks.test_raw_ctrl_c_sigint_and_sigterm_cancel_active_groups_and_save_partials) ... ok
+test_result_and_second_app_through_actual_bridge (test_terminal.TerminalChecks.test_result_and_second_app_through_actual_bridge) ... ok
+test_unknown_cost_is_not_zero_and_prevents_builder (test_terminal.TerminalChecks.test_unknown_cost_is_not_zero_and_prevents_builder) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 29.773s
+
+OK
+
+> machina@0.0.1 test:bridge
+> tsx --test tests/*.test.ts tests/*.test.tsx
+
+✔ JSON stdin request, validated result and unknown accounting (370.769792ms)
+✔ reject malformed, missing, duplicate, nonzero and false-success replies (1267.213083ms)
+✔ probe result crosses the real Python bridge without model calls (109.721417ms)
+✔ real bridge rejects an invalid request before any runtime call (93.329083ms)
+✔ abort cancels bridge and its tracked descendant group (318.079375ms)
+✔ bridge crash triggers cleanup of independently owned runtime group (315.11ms)
+✔ copied terminal text and bounded choices preserve safe content (24.175375ms)
+✔ blocked readiness keeps Recheck available and makes no create call (169.769541ms)
+✔ empty request and Escape never create a run; Ctrl-C requests 130 (407.681458ms)
+✔ request runs through progress/result and a second app starts with fresh input (811.192584ms)
+✔ changed prerequisite preserves the submitted draft and prevents a paid run (327.297167ms)
+✔ operator session waits for cancellation cleanup before closing (31.7805ms)
+✔ cleanup failure stays visible after a handled operation error (0.191792ms)
+[?25h
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2659.400125

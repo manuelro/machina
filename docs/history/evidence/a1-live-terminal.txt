@@ -1,0 +1,147 @@
+Actual npm start, installed Claude account readiness, no nonempty request submitted.
+Normal Exit: 0. Original TTY attributes restored. No run directories created.
+
+
+> machina@0.0.1 start
+> tsx src/cli/index.ts
+
+ Software Factory · Machina
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: checking
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: checking
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: checking
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: ready · 2.1.197 (Claude Code) · existing login ready
+ Runs location: checking
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: ready · 2.1.197 (Claude Code) · existing login ready
+ Runs location: ready ·
+ $TMPDIR/machina-live-readiness-p8132mx_
+ Ready
+
+ ❯ New app
+   Recheck readiness
+   Exit
+
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: ready · 2.1.197 (Claude Code) · existing login ready
+ Runs location: ready ·
+ $TMPDIR/machina-live-readiness-p8132mx_
+
+ Describe the app you want to build:
+ ╭────────────────────────────────────────────────────────────────────────────────────────────────╮
+ │ A habit tracker with daily completion, streaks, and persistence                                │
+ ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+ Enter build · Esc back · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: ready · 2.1.197 (Claude Code) · existing login ready
+ Runs location: ready ·
+ $TMPDIR/machina-live-readiness-p8132mx_
+
+ Describe the app you want to build:
+ ╭────────────────────────────────────────────────────────────────────────────────────────────────╮
+ │ A habit tracker with daily completion, streaks, and persistence                                │
+ ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+ Error: Describe an app before submitting.
+ Enter build · Esc back · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: ready · 2.1.197 (Claude Code) · existing login ready
+ Runs location: ready ·
+ $TMPDIR/machina-live-readiness-p8132mx_
+ Ready
+
+ ❯ New app
+   Recheck readiness
+   Exit
+
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: ready · 2.1.197 (Claude Code) · existing login ready
+ Runs location: ready ·
+ $TMPDIR/machina-live-readiness-p8132mx_
+ Ready
+
+   New app
+ ❯ Recheck readiness
+   Exit
+
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: checking
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: checking
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: checking
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: ready · 2.1.197 (Claude Code) · existing login ready
+ Runs location: checking
+ Checking prerequisites…
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: ready · 2.1.197 (Claude Code) · existing login ready
+ Runs location: ready ·
+ $TMPDIR/machina-live-readiness-p8132mx_
+ Ready
+
+ ❯ New app
+   Recheck readiness
+   Exit
+
+ ↑/↓ choose · Enter select · Ctrl+C exit
+ Software Factory · Machina
+ Configuration: ready · settings.yml · claude
+ Node/npm: ready · Node 24.24.0 · npm 11.21.3
+ Python/runtime/account: ready · 2.1.197 (Claude Code) · existing login ready
+ Runs location: ready ·
+ $TMPDIR/machina-live-readiness-p8132mx_
+ Ready
+
+   New app
+   Recheck readiness
+ ❯ Exit
+
+ Stopping processes and saving available artifacts…
+⠙

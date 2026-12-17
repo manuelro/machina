@@ -1,0 +1,26 @@
+
+> machina@0.0.1 runtime:probe
+> tsx src/runtime/probe.ts
+
+{
+  "version": 1,
+  "type": "probe",
+  "runtime": "claude",
+  "executable": "~/.nvm/versions/node/v20.18.0/bin/claude",
+  "version_string": "2.1.197 (Claude Code)",
+  "authenticated": true,
+  "blockers": [],
+  "live_call_verified": false
+}
+{
+  "version": 1,
+  "type": "probe",
+  "runtime": "codex",
+  "executable": "~/.nvm/versions/node/v20.18.0/bin/codex",
+  "version_string": "codex-cli 0.177.4",
+  "authenticated": true,
+  "blockers": [
+    "Codex MCP/plugin/hook disabling and role tool permissions need verification; read-only sandbox does not disable execution tools for the Specifier."
+  ],
+  "live_call_verified": false
+}
