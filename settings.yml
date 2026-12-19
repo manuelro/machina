@@ -1,0 +1,18 @@
+runtime: claude
+limits:
+  cycles: 3
+  questions: 2
+  agent_seconds: 600
+  run_seconds: 2700
+  check_seconds: 300
+  allowance_usd: 10
+  minimum_call_usd: 0.25
+  chat_messages: 10
+  # command_seconds: 300     # one command of the Builder; agent_seconds is the model's own time
+  # session_ask_percent: 85  # ask before another call once this much of the Claude session or week is used
+storage:
+  max_total_gb: 2
+  compress_after_days: 2
+  min_free_disk_gb: 5
+self_heal:
+  allowance_usd: 1 # one call that proposes how to repair Machina; apart from limits.allowance_usd

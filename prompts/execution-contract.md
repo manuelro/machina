@@ -1,0 +1,1 @@
+Use locally installed Node/npm (factory Node {{node_version}}). Produce package.json and package-lock.json, npm run build and static dist/. No backend or system package installation. Work only in the app workspace. Never launch another agent or runtime CLI. Do not change factory artifacts.

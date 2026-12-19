@@ -1,0 +1,32 @@
+{
+  "source": "resume-tool",
+  "source_url": "https://github.com/manuelro/resume",
+  "source_revision": "72c19a39f8d7c8238e4aebf97983e859ddc45f65",
+  "source_license": null,
+  "files": [
+    {
+      "path": "ui/authoring_process.py",
+      "sha256": "f55ae6322e183787bed9f9b745621a89de90d1249636d5a685a86ac43409b266"
+    },
+    {
+      "path": "ui/authoring_execution.py",
+      "sha256": "bfd6a90b2407e39a5386162d03cd9d8fca0c39a10c474db1bb3f4f7076fb3672"
+    },
+    {
+      "path": "ui/provider_contract.py",
+      "sha256": "932c9fe51a0b3512d9dedb331084b44c24dfade64ab128dff7030103ce46f049"
+    },
+    {
+      "path": "ui/usage.py",
+      "sha256": "2c0913ec579110c2239f3bfbf8a7110e6e64655f0f8807cac540cba64ac213a3"
+    },
+    {
+      "path": "tests/test_authoring_process.py",
+      "sha256": "f0e3aa5903f9d73a1a2022bea2e09b542e6820d2e1bcf612b717edd09e3c0cbf"
+    },
+    {
+      "path": "tests/test_provider_contract.py",
+      "sha256": "db1945acf7931caac500bc439cecfa042d0665fb1655a28ea49335dd6a10719e"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "machina",
+  "version": "0.0.1",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.24.0 <25"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "npm run test:python && npm run test:bridge",
+    "test:python": ".venv/bin/python -m unittest discover -s python/tests -v",
+    "test:bridge": "tsx --test tests/*.test.ts tests/*.test.tsx",
+    "runtime:probe": "tsx src/runtime/probe.ts",
+    "start": "tsx src/cli/index.ts",
+    "demo": "tsx src/cli/index.ts --demo",
+    "replay": "tsx src/cli/replay.ts",
+    "diagnose": "tsx src/cli/diagnose.ts",
+    "storage": "tsx src/cli/storage.ts",
+    "eval:context": "tsx scripts/eval-context.ts",
+    "setup:browser": "playwright install chromium",
+    "test:browser": "MACHINA_BROWSER_TEST=1 node --import tsx --test tests/browser.test.ts"
+  },
+  "dependencies": {
+    "ignore": "^7.0.18",
+    "ink": "8.0.0",
+    "playwright": "^1.58.2",
+    "react": "19.3.1",
+    "yaml": "^2.8.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "19.3.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}

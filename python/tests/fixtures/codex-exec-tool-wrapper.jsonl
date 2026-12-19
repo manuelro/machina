@@ -1,0 +1,9 @@
+{"type": "thread.started", "thread_id": "fixture"}
+{"type": "turn.started"}
+{"type": "item.completed", "item": {"id": "item_0", "type": "agent_message", "text": "Inspecting existing files.", "phase": "commentary"}}
+{"type": "item.started", "item": {"id": "item_1", "type": "tool_call", "tool": "exec"}}
+{"type": "item.started", "item": {"id": "item_2", "type": "command_execution", "command": "node fixture.js", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_2", "type": "command_execution", "command": "node fixture.js", "status": "completed", "exit_code": 0, "aggregated_output": "fixture"}}
+{"type": "item.completed", "item": {"id": "item_1", "type": "tool_call", "tool": "exec"}}
+{"type": "item.completed", "item": {"id": "item_3", "type": "agent_message", "text": "{\"ok\":\"yes\"}", "phase": "final_answer"}}
+{"type": "turn.completed", "usage": {"input_tokens": 12, "output_tokens": 4}}

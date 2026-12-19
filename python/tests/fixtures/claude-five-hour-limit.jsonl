@@ -1,0 +1,2 @@
+{"type": "rate_limit_event", "rate_limit_info": {"status": "rejected", "resetsAt": 1797438600, "rateLimitType": "five_hour"}}
+{"type": "result", "subtype": "success", "is_error": true, "num_turns": 1, "api_error": "usage_limit_reached", "api_error_status": 429, "result": "You've hit your 5-hour limit \u00b7 resets 4:30pm (Etc/UTC)", "total_cost_usd": 0}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Habit tracker</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Habit tracker</h1>
+    <form id="add" novalidate>
+      <label for="name">New habit</label>
+      <div class="row">
+        <input id="name" autocomplete="off" aria-describedby="error">
+        <button>Add</button>
+      </div>
+      <p id="error" role="alert"></p>
+    </form>
+    <ul id="habits"></ul>
+    <p id="empty">No habits yet. Add your first one.</p>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

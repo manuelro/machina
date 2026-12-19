@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and shared experience
+    url: https://github.com/manuelro/machina/discussions
+    about: Ask how to use Machina or share what you learned.
+  - name: Private security report
+    url: https://github.com/manuelro/machina/security/advisories/new
+    about: Report an undisclosed vulnerability privately; do not include it in a public issue.

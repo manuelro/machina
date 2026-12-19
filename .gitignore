@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+runs/
+.DS_Store
+.env
+.env.*
+.npmrc
+*.tsbuildinfo
+replays/
+/Mirror/
+*.log
+coverage/
+.next/
+test-results/
+playwright-report/
+.claude/settings.local.json
+/.machina/self/
+
+# Local planning notes and historical development records
+/plans/
+/docs/history/
+/seed-plan.md
+/docs/self-plan.md

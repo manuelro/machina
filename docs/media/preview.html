@@ -1,0 +1,30 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Machina demo style preview</title>
+<style>
+  * {box-sizing: border-box}
+  body {margin: 0; padding: 24px; background: #202530; color: #e8ebf1; font: 15px system-ui}
+  header {display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin-bottom: 12px}
+  select {font: inherit; padding: 8px; max-width: 100%}
+  p {color: #b7bfce; line-height: 1.5}
+  code {color: #fff}
+  #viewport {position: relative; overflow: hidden; box-shadow: 0 8px 40px #0006}
+  iframe {width: 1280px; height: 800px; border: 0; transform-origin: top left}
+</style>
+<header><strong>Demo style preview</strong><label>Scene <select id="scene"></select></label><span id="status">Reloads when source files change</span></header>
+<p>Edit <code>docs/media/tokens.css</code> for styles or <code>scenes.js</code> for captions. Terminal and app panels use illustrative sample content; the wrapper and text use the export renderer.</p>
+<div id="viewport"><iframe title="Demo scene"></iframe></div>
+<script type="module">
+import {scenes} from './scenes.js';
+const select = document.querySelector('select'); const frame = document.querySelector('iframe'); const viewport = document.querySelector('#viewport');
+scenes.forEach((scene, index) => select.add(new Option(`${index + 1}. ${scene.caption}`, index)));
+select.value = String(Math.max(0, Math.min(scenes.length - 1, Number(location.hash.slice(1)) || 0)));
+function show() {location.hash = select.value; frame.src = `stage.html?preview=1&scene=${select.value}`;}
+select.onchange = show; show();
+function resize() {const scale = Math.min(1, (innerWidth - 48) / 1280); viewport.style.width = `${1280 * scale}px`; viewport.style.height = `${800 * scale}px`; frame.style.transform = `scale(${scale})`;}
+addEventListener('resize', resize); resize();
+const events = new EventSource('/events'); events.onmessage = () => location.reload();
+events.onerror = () => document.querySelector('#status').textContent = 'Preview server disconnected; restart it to restore live reload';
+events.onopen = () => document.querySelector('#status').textContent = 'Reloads when source files change';
+</script>
